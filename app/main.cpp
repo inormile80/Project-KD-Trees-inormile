@@ -1,7 +1,7 @@
 #include <iostream>
 #include <map>
 #include "../code/KDT.cpp"
-#include "map_def.h"
+#include "../code/map_def.h"
 #include "../code/app_funcs.cpp"
 
 using namespace std;
